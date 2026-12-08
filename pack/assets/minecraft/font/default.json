@@ -254,8 +254,8 @@
     {
       "type": "bitmap",
       "file": "viet:item/pho_bo.png",
-      "ascent": 11,
-      "height": 14,
+      "ascent": 7,
+      "height": 8,
       "chars": [
         ""
       ]
@@ -263,8 +263,8 @@
     {
       "type": "bitmap",
       "file": "viet:item/banh_chung.png",
-      "ascent": 11,
-      "height": 14,
+      "ascent": 7,
+      "height": 8,
       "chars": [
         ""
       ]
@@ -272,8 +272,8 @@
     {
       "type": "bitmap",
       "file": "viet:item/ca_phe_sua_da.png",
-      "ascent": 11,
-      "height": 14,
+      "ascent": 7,
+      "height": 8,
       "chars": [
         ""
       ]
@@ -281,8 +281,8 @@
     {
       "type": "bitmap",
       "file": "viet:item/com_tam.png",
-      "ascent": 11,
-      "height": 14,
+      "ascent": 7,
+      "height": 8,
       "chars": [
         ""
       ]
@@ -290,8 +290,8 @@
     {
       "type": "bitmap",
       "file": "viet:item/xoi_gac.png",
-      "ascent": 11,
-      "height": 14,
+      "ascent": 7,
+      "height": 8,
       "chars": [
         ""
       ]
@@ -299,8 +299,8 @@
     {
       "type": "bitmap",
       "file": "viet:item/banh_mi.png",
-      "ascent": 11,
-      "height": 14,
+      "ascent": 7,
+      "height": 8,
       "chars": [
         ""
       ]
