@@ -1,6 +1,41 @@
 {
   "providers": [
     {
+      "type": "space",
+      "advances": {
+        "": -1,
+        "": -2,
+        "": -4,
+        "": -8,
+        "": -16,
+        "": -32,
+        "": -64,
+        "": -128,
+        "": 1,
+        "": 2,
+        "": 4,
+        "": 8
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/star_full.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "★"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/star_empty.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "☆"
+      ]
+    },
+    {
       "type": "bitmap",
       "file": "viet:font/badge_tien_ich.png",
       "ascent": 8,
@@ -52,6 +87,141 @@
       "height": 9,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t1_l.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t1_m16.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t1_m8.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t1_m2.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t1_r.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t2_l.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t2_m16.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t2_m8.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t2_m2.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t2_r.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t3_l.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t3_m16.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t3_m8.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t3_m2.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/np_t3_r.png",
+      "ascent": 10,
+      "height": 13,
+      "chars": [
+        ""
       ]
     }
   ]
