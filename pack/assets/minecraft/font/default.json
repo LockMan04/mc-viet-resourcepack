@@ -232,6 +232,24 @@
       "chars": [
         ""
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/cooking_pot_water.png",
+      "ascent": 13,
+      "height": 166,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/cooking_pot_dry.png",
+      "ascent": 13,
+      "height": 166,
+      "chars": [
+        ""
+      ]
     }
   ]
 }
