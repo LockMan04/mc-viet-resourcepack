@@ -607,6 +607,42 @@
       "advances": {
         "": 1
       }
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/toast_saferoom.png",
+      "ascent": 25,
+      "height": 32,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/toast_chest.png",
+      "ascent": 25,
+      "height": 32,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/toast_warn.png",
+      "ascent": 25,
+      "height": 32,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/toast_ok.png",
+      "ascent": 25,
+      "height": 32,
+      "chars": [
+        ""
+      ]
     }
   ]
 }
