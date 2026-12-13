@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "viet:item/book_ow_3_buc_thu"
+  }
+}
