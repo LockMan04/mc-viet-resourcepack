@@ -3,18 +3,18 @@
     {
       "type": "space",
       "advances": {
-        "": -1,
-        "": -2,
-        "": -4,
-        "": -8,
-        "": -16,
-        "": -32,
-        "": -64,
-        "": -128,
-        "": 1,
-        "": 2,
-        "": 4,
-        "": 8
+        "\uf001": -1,
+        "\uf002": -2,
+        "\uf003": -4,
+        "\uf004": -8,
+        "\uf005": -16,
+        "\uf006": -32,
+        "\uf007": -64,
+        "\uf008": -128,
+        "\uf011": 1,
+        "\uf012": 2,
+        "\uf013": 4,
+        "\uf014": 8
       }
     },
     {
@@ -23,7 +23,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        "★"
+        "\u2605"
       ]
     },
     {
@@ -32,7 +32,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        "⭑"
+        "\u2b51"
       ]
     },
     {
@@ -41,7 +41,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        "☆"
+        "\u2606"
       ]
     },
     {
@@ -50,7 +50,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        ""
+        "\ue001"
       ]
     },
     {
@@ -59,7 +59,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        ""
+        "\ue002"
       ]
     },
     {
@@ -68,7 +68,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        ""
+        "\ue003"
       ]
     },
     {
@@ -77,7 +77,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        ""
+        "\ue004"
       ]
     },
     {
@@ -86,7 +86,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        ""
+        "\ue005"
       ]
     },
     {
@@ -95,7 +95,7 @@
       "ascent": 8,
       "height": 9,
       "chars": [
-        ""
+        "\ue006"
       ]
     },
     {
@@ -104,7 +104,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue101"
       ]
     },
     {
@@ -113,7 +113,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue102"
       ]
     },
     {
@@ -122,7 +122,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue103"
       ]
     },
     {
@@ -131,7 +131,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue104"
       ]
     },
     {
@@ -140,7 +140,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue105"
       ]
     },
     {
@@ -149,7 +149,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue111"
       ]
     },
     {
@@ -158,7 +158,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue112"
       ]
     },
     {
@@ -167,7 +167,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue113"
       ]
     },
     {
@@ -176,7 +176,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue114"
       ]
     },
     {
@@ -185,7 +185,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue115"
       ]
     },
     {
@@ -194,7 +194,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue121"
       ]
     },
     {
@@ -203,7 +203,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue122"
       ]
     },
     {
@@ -212,7 +212,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue123"
       ]
     },
     {
@@ -221,7 +221,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue124"
       ]
     },
     {
@@ -230,7 +230,7 @@
       "ascent": 10,
       "height": 13,
       "chars": [
-        ""
+        "\ue125"
       ]
     },
     {
@@ -239,7 +239,7 @@
       "ascent": 13,
       "height": 166,
       "chars": [
-        ""
+        "\ue200"
       ]
     },
     {
@@ -248,7 +248,7 @@
       "ascent": 13,
       "height": 166,
       "chars": [
-        ""
+        "\ue201"
       ]
     },
     {
@@ -257,7 +257,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue210"
       ]
     },
     {
@@ -266,7 +266,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue211"
       ]
     },
     {
@@ -275,7 +275,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue212"
       ]
     },
     {
@@ -284,7 +284,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue213"
       ]
     },
     {
@@ -293,7 +293,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue214"
       ]
     },
     {
@@ -302,7 +302,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue215"
       ]
     },
     {
@@ -311,7 +311,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue230"
       ]
     },
     {
@@ -320,7 +320,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue231"
       ]
     },
     {
@@ -329,7 +329,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue232"
       ]
     },
     {
@@ -338,7 +338,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue233"
       ]
     },
     {
@@ -347,7 +347,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue234"
       ]
     },
     {
@@ -356,7 +356,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue235"
       ]
     },
     {
@@ -365,7 +365,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue236"
       ]
     },
     {
@@ -374,7 +374,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue237"
       ]
     },
     {
@@ -383,7 +383,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue238"
       ]
     },
     {
@@ -392,7 +392,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue239"
       ]
     },
     {
@@ -401,7 +401,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue23a"
       ]
     },
     {
@@ -410,7 +410,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue23b"
       ]
     },
     {
@@ -419,7 +419,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue23c"
       ]
     },
     {
@@ -428,7 +428,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue23d"
       ]
     },
     {
@@ -437,7 +437,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue23e"
       ]
     },
     {
@@ -446,7 +446,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue23f"
       ]
     },
     {
@@ -455,7 +455,7 @@
       "ascent": 7,
       "height": 8,
       "chars": [
-        ""
+        "\ue240"
       ]
     },
     {
@@ -464,7 +464,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue250"
       ]
     },
     {
@@ -473,7 +473,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue251"
       ]
     },
     {
@@ -482,7 +482,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue252"
       ]
     },
     {
@@ -491,7 +491,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue253"
       ]
     },
     {
@@ -500,7 +500,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue254"
       ]
     },
     {
@@ -509,7 +509,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue255"
       ]
     },
     {
@@ -518,7 +518,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue256"
       ]
     },
     {
@@ -527,7 +527,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue257"
       ]
     },
     {
@@ -536,7 +536,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue258"
       ]
     },
     {
@@ -545,7 +545,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue259"
       ]
     },
     {
@@ -554,7 +554,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue25a"
       ]
     },
     {
@@ -563,7 +563,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue25b"
       ]
     },
     {
@@ -572,7 +572,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue25c"
       ]
     },
     {
@@ -581,7 +581,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue25d"
       ]
     },
     {
@@ -590,7 +590,7 @@
       "ascent": 9,
       "height": 12,
       "chars": [
-        ""
+        "\ue25e"
       ]
     },
     {
@@ -599,14 +599,77 @@
       "ascent": 8,
       "height": 10,
       "chars": [
-        ""
+        "\ue241"
       ]
     },
     {
       "type": "space",
       "advances": {
-        "": 1
+        "\ue242": 1
       }
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/bun_bo_hue.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue216"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/bun_cha.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue217"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/goi_cuon.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue218"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/che_khuc_bach.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue219"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/lau_hai_san.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue21a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/banh_xeo.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue21b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:item/star_shard.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [
+        "\ue21c"
+      ]
     }
   ]
 }
