@@ -670,6 +670,42 @@
       "chars": [
         "\ue21c"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/sky/illus_sky_islands_sketch.png",
+      "ascent": 8,
+      "height": 62,
+      "chars": [
+        "\ue401"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/sky/illus_angel_statue_sketch.png",
+      "ascent": 8,
+      "height": 62,
+      "chars": [
+        "\ue402"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/sky/illus_altar_overview.png",
+      "ascent": 8,
+      "height": 62,
+      "chars": [
+        "\ue403"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "viet:font/sky/illus_loi_tinh_tu_silhouette.png",
+      "ascent": 8,
+      "height": 36,
+      "chars": [
+        "\ue405"
+      ]
     }
   ]
 }

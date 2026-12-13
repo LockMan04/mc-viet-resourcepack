@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "viet:item/item_loi_tinh_tu"
+  }
+}
