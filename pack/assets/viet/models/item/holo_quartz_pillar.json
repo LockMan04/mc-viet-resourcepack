@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "viet:item/holo_quartz_pillar_end",
+    "side": "viet:item/holo_quartz_pillar_side"
+  }
+}
