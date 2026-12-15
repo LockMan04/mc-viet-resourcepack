@@ -1,0 +1,124 @@
+{
+  "textures": {
+    "tex": "viet:item/vfx_slash_gold"
+  },
+  "elements": [
+    {
+      "from": [
+        -14,
+        7.95,
+        -14
+      ],
+      "to": [
+        30,
+        8.05,
+        30
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "texture": "#tex"
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "texture": "#tex"
+        }
+      }
+    },
+    {
+      "from": [
+        -13,
+        8.55,
+        -13
+      ],
+      "to": [
+        29,
+        8.65,
+        29
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "texture": "#tex"
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "texture": "#tex"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "x",
+        "angle": 22.5
+      }
+    },
+    {
+      "from": [
+        -13,
+        7.35,
+        -13
+      ],
+      "to": [
+        29,
+        7.45,
+        29
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "texture": "#tex"
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "texture": "#tex"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "x",
+        "angle": -22.5
+      }
+    }
+  ]
+}

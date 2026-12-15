@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "tex": "viet:item/vfx_storm_wall_crimson"
+  },
+  "elements": [
+    {
+      "from": [
+        -16,
+        -16,
+        7.95
+      ],
+      "to": [
+        32,
+        32,
+        8.05
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tex"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#tex"
+        }
+      }
+    }
+  ]
+}

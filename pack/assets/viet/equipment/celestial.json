@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "viet:celestial"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "viet:celestial"
+      }
+    ]
+  }
+}

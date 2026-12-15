@@ -1,0 +1,1 @@
+{"textures":{"tex":"viet:item/vfx_slash_cyan"},"elements":[{"from":[-14,7.95,-14],"to":[30,8.05,30],"shade":false,"faces":{"up":{"uv":[0,16,16,0],"texture":"#tex"},"down":{"uv":[0,0,16,16],"texture":"#tex"}}}]}
