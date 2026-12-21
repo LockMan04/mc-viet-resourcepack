@@ -1,0 +1,20 @@
+CREDITS - Enchanted book covers
+================================
+
+Even Better Enchants by Mythitorium
+Modrinth project: https://modrinth.com/resourcepack/even-better-enchants
+(project id 6udpuGCH, version scd0ojNG, version_number 3-1.21.5, name "EBE 1.21.11+")
+
+Better Enchant Books by Yomna
+Planet Minecraft: https://www.planetminecraft.com/texture-pack/yomny-pack-better-enchanted-book/
+
+License / rights note:
+- Modrinth metadata lists the Even Better Enchants license as Apache-2.0.
+- The original README.txt inside the Even Better Enchants zip states
+  "All rights reserved" for the original assets, and the Modrinth page says
+  Even Better Enchants is an edit and continuation of Better Enchant Books
+  by Yomna, published with permission, and asks modpack users to give credit
+  by name and link to the project.
+- The enchanted book cover assets in this pack are NOT our own work. They are
+  included with the credit above, per that usage request. The original
+  README.txt is preserved verbatim as README-even-better-enchants.txt.
