@@ -1,0 +1,18 @@
+{
+    "variants": {
+        "": [ { "model": "block/poplar_planks", "weight":1 }
+,{ "model": "block/poplar_planks1", "weight":1 }
+,{ "model": "block/poplar_planks2", "weight":1 }
+,{ "model": "block/poplar_planks3", "weight":1 }
+,{ "model": "block/poplar_planks4", "weight":1 }
+,{ "model": "block/poplar_planks5", "weight":2 }
+,{ "model": "block/poplar_planks6", "weight":2 }
+,{ "model": "block/poplar_planks7", "weight":2 }
+,{ "model": "block/poplar_planks8", "weight":2 }
+,{ "model": "block/poplar_planks9", "weight":1 }
+,{ "model": "block/poplar_planks10", "weight":1 }
+,{ "model": "block/poplar_planks11", "weight":1 }
+,{ "model": "block/poplar_planks12", "weight":1}
+
+ ]   }
+}

@@ -1,0 +1,30 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/sulfur_bricks",
+                "weight": 12
+            },
+            {
+                "model": "block/sulfur_bricks1",
+                "weight": 8
+            },
+            {
+                "model": "block/sulfur_bricks2",
+                "weight": 8
+            },
+            {
+                "model": "block/sulfur_bricks3",
+                "weight": 8
+            },
+            {
+                "model": "block/sulfur_bricks4",
+                "weight": 8
+            },
+            {
+                "model": "block/sulfur_bricks5",
+                "weight": 5
+            }
+        ]
+    }
+}

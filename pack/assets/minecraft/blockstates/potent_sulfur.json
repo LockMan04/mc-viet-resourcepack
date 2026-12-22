@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/potent_sulfur",
+                "weight": 12
+            },
+            {
+                "model": "block/potent_sulfur1",
+                "weight": 10
+            },
+            {
+                "model": "block/potent_sulfur2",
+                "weight": 10
+            },
+            {
+                "model": "block/potent_sulfur3",
+                "weight": 10
+            }
+        ]
+    }
+}

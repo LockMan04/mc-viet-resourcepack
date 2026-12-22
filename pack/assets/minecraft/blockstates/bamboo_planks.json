@@ -1,0 +1,34 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/bamboo_planks",
+                "weight": 2
+            },
+            {
+                "model": "block/bamboo_planks1",
+                "weight": 2
+            },
+            {
+                "model": "block/bamboo_planks2",
+                "weight": 2
+            },
+            {
+                "model": "block/bamboo_planks3",
+                "weight": 2
+            },
+            {
+                "model": "block/bamboo_planks4",
+                "weight": 2
+            },
+            {
+                "model": "block/bamboo_planks5",
+                "weight": 2
+            },
+            {
+                "model": "block/bamboo_planks6",
+                "weight": 2
+            }
+        ]
+    }
+}

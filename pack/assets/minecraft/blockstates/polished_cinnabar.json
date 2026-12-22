@@ -1,0 +1,26 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/polished_cinnabar",
+                "weight": 60
+            },
+            {
+                "model": "block/polished_cinnabar1",
+                "weight": 40
+            },
+            {
+                "model": "block/polished_cinnabar2",
+                "weight": 40
+            },
+            {
+                "model": "block/polished_cinnabar3",
+                "weight": 40
+            },
+            {
+                "model": "block/polished_cinnabar4",
+                "weight": 20
+            }
+        ]
+    }
+}

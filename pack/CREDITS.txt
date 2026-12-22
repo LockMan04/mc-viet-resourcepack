@@ -18,3 +18,22 @@ License / rights note:
 - The enchanted book cover assets in this pack are NOT our own work. They are
   included with the credit above, per that usage request. The original
   README.txt is preserved verbatim as README-even-better-enchants.txt.
+
+CREDITS - Vanilla block/item/environment overhaul (Stay True)
+=============================================================
+
+Stay True by HaiMcFly
+CurseForge project: https://www.curseforge.com/minecraft/texture-packs/stay-true
+
+Stay True Updated (26.3 port & new block textures) by SuwLeBalai
+CurseForge project: https://www.curseforge.com/minecraft/texture-packs/stay-true-updated
+(file Stay_True_26.3_v2.zip, id 10464448)
+
+Integration notes:
+- Merged selectively into assets/minecraft/ without overwriting any existing
+  server assets (viet/*, Even Better Enchants, custom armor/equipment, fonts,
+  lang, trapped chest textures, pack.mcmeta, pack.png).
+- Removed mod-only assets (biomesoplenty), invalid resource-location paths,
+  broken legacy models/blockstates, and biome colormaps / sky environment
+  overrides so Terralith, Nullscape, and ThienVanDao preserve their custom
+  biome colors and skybox.

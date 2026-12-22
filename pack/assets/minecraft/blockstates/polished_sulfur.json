@@ -1,0 +1,26 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/polished_sulfur",
+                "weight": 60
+            },
+            {
+                "model": "block/polished_sulfur1",
+                "weight": 40
+            },
+            {
+                "model": "block/polished_sulfur2",
+                "weight": 40
+            },
+            {
+                "model": "block/polished_sulfur3",
+                "weight": 40
+            },
+            {
+                "model": "block/polished_sulfur4",
+                "weight": 20
+            }
+        ]
+    }
+}
