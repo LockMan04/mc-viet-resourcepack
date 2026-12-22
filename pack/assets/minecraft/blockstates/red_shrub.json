@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/red_shrub",
+                "weight": 3
+            },
+            {
+                "model": "block/red_shrub1",
+                "weight": 3
+            },
+            {
+                "model": "block/red_shrub2",
+                "weight": 2
+            },
+            {
+                "model": "block/red_shrub3",
+                "weight": 2
+            }
+        ]
+    }
+}

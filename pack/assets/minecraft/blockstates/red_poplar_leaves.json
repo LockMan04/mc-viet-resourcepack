@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/red_poplar_leaves"
+            },
+            {
+                "model": "block/red_poplar_leaves1"
+            }
+        ]
+    }
+}

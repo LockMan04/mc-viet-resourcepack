@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/cinnabar",
+                "weight": 12
+            },
+            {
+                "model": "block/cinnabar1",
+                "weight": 10
+            },
+            {
+                "model": "block/cinnabar2",
+                "weight": 10
+            },
+            {
+                "model": "block/cinnabar3",
+                "weight": 10
+            }
+        ]
+    }
+}

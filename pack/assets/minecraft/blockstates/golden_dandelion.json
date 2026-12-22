@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "": [ { "model": "block/golden_dandelion", "weight":4 }
+,{ "model": "block/golden_dandelion1", "weight":4 }
+,{ "model": "block/golden_dandelion2", "weight":4 }
+,{ "model": "block/golden_dandelion3", "weight":3 }
+ ]   }
+}

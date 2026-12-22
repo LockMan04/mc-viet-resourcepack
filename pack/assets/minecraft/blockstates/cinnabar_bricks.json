@@ -1,0 +1,30 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/cinnabar_bricks",
+                "weight": 12
+            },
+            {
+                "model": "block/cinnabar_bricks1",
+                "weight": 8
+            },
+            {
+                "model": "block/cinnabar_bricks2",
+                "weight": 8
+            },
+            {
+                "model": "block/cinnabar_bricks3",
+                "weight": 8
+            },
+            {
+                "model": "block/cinnabar_bricks4",
+                "weight": 8
+            },
+            {
+                "model": "block/cinnabar_bricks5",
+                "weight": 5
+            }
+        ]
+    }
+}

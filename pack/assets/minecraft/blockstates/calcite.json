@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/calcite",
+                "weight": 12
+            },
+            {
+                "model": "block/calcite1",
+                "weight": 10
+            },
+            {
+                "model": "block/calcite2",
+                "weight": 10
+            },
+            {
+                "model": "block/calcite3",
+                "weight": 10
+            }
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "": [
+            {
+                "model": "block/sulfur",
+                "weight": 12
+            },
+            {
+                "model": "block/sulfur1",
+                "weight": 10
+            },
+            {
+                "model": "block/sulfur2",
+                "weight": 10
+            },
+            {
+                "model": "block/sulfur3",
+                "weight": 10
+            }
+        ]
+    }
+}
