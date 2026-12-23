@@ -37,3 +37,19 @@ Integration notes:
   broken legacy models/blockstates, and biome colormaps / sky environment
   overrides so Terralith, Nullscape, and ThienVanDao preserve their custom
   biome colors and skybox.
+
+CREDITS - Weapon & tool trims (Tool Trims)
+==========================================
+
+Tool Trims by JoeFly
+Modrinth project: https://modrinth.com/datapack/tool-trims
+(version 3.0.8, file tool-trims-v3.0.8-for-1.21.11+.zip)
+
+Integration notes:
+- Flattened 26.3 resource overlays into pack/assets/ (minecraft + tooltrims).
+- Merged the 4 Tool Trims smithing template cases into
+  pack/assets/minecraft/items/enchanted_book.json while preserving all
+  Even Better Enchants book covers.
+- Excluded legacy core shaders (shaders/core/*) and Paint.NET source files (.pdn)
+  for clean Vanilla 26.3 + Sodium compatibility.
+- Added Vietnamese translations in pack/assets/tooltrims/lang/vi_vn.json.

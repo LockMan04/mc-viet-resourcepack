@@ -1,0 +1,16 @@
+{
+    "tooltrims.title": "Tool Trims",
+    "advancements.adventure.shiny_tools.title": "Công Cụ Lấp Lánh",
+    "advancements.adventure.shiny_tools.description": "Khảm hoa văn cho một vũ khí hoặc công cụ tại Bàn Rèn",
+    "advancements.adventure.tools_of_all_styles.title": "Đủ Mọi Phong Cách",
+    "advancements.adventure.tools_of_all_styles.description": "Áp dụng tất cả các khuôn khảm vũ khí ít nhất một lần",
+    "template.tooltrims.applies_to": "Vũ Khí & Công Cụ",
+    "trim_pattern.tooltrims.linear": "Hoa Văn Đường Thẳng",
+    "trim_pattern.tooltrims.tracks": "Hoa Văn Đường Ray",
+    "trim_pattern.tooltrims.charge": "Hoa Văn Xung Kích",
+    "trim_pattern.tooltrims.frost": "Hoa Văn Băng Giá",
+    "tooltip.linear_template": "Khuôn Rèn Vũ Khí Đường Thẳng퀀",
+    "tooltip.tracks_template": "Khuôn Rèn Vũ Khí Đường Ray퀁",
+    "tooltip.charge_template": "Khuôn Rèn Vũ Khí Xung Kích퀂",
+    "tooltip.frost_template": "Khuôn Rèn Vũ Khí Băng Giá퀃"
+}
