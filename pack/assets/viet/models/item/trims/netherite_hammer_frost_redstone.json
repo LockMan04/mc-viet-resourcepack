@@ -1,0 +1,7 @@
+{
+  "parent": "viet:item/netherite_hammer",
+  "textures": {
+    "layer0": "viet:item/netherite_hammer",
+    "layer1": "viet:trims/items/hammer_frost_redstone"
+  }
+}

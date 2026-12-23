@@ -1,0 +1,7 @@
+{
+  "parent": "viet:item/iron_hammer",
+  "textures": {
+    "layer0": "viet:item/iron_hammer",
+    "layer1": "viet:trims/items/hammer_tracks_emerald"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "viet:item/stone_hammer",
+  "textures": {
+    "layer0": "viet:item/stone_hammer",
+    "layer1": "viet:trims/items/hammer_frost_iron"
+  }
+}
