@@ -9,12 +9,6 @@
       {
         "texture": "viet:celestial"
       }
-    ],
-    "wings": [
-      {
-        "texture": "minecraft:elytra",
-        "use_player_texture": true
-      }
     ]
   }
 }
