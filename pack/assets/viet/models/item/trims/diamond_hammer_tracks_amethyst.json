@@ -1,0 +1,7 @@
+{
+  "parent": "viet:item/diamond_hammer",
+  "textures": {
+    "layer0": "viet:item/diamond_hammer",
+    "layer1": "viet:trims/items/hammer_tracks_amethyst"
+  }
+}
