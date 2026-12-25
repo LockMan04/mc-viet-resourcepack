@@ -3,6 +3,6 @@
     "textures": {
         "bottom": "block/dirt",
         "top": "block/podzol_top1",
-        "side": "block/podzol_side"
+        "side": "block/podzol_top1"
     }
 }
