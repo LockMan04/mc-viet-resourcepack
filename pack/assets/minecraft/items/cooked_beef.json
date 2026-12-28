@@ -90,6 +90,27 @@
           "type": "minecraft:model",
           "model": "viet:item/banh_xeo"
         }
+      },
+      {
+        "threshold": 2013,
+        "model": {
+          "type": "minecraft:model",
+          "model": "viet:item/ca_kho_to"
+        }
+      },
+      {
+        "threshold": 2014,
+        "model": {
+          "type": "minecraft:model",
+          "model": "viet:item/canh_chua_ca_loc"
+        }
+      },
+      {
+        "threshold": 2015,
+        "model": {
+          "type": "minecraft:model",
+          "model": "viet:item/bun_ca"
+        }
       }
     ]
   }
