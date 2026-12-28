@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "viet:item/fish_ca_chep_thien_van_cooked"
+  }
+}

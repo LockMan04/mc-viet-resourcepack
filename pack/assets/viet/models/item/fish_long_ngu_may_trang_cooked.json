@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "viet:item/fish_long_ngu_may_trang_cooked"
+  }
+}
