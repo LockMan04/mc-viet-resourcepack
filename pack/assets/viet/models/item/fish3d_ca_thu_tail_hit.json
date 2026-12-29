@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "fish": "viet:item/fish3d_ca_thu_hit",
+    "particle": "viet:item/fish3d_ca_thu_hit"
+  },
+  "elements": [
+    {
+      "name": "tail",
+      "from": [
+        7.5,
+        5.0,
+        4.0
+      ],
+      "to": [
+        8.5,
+        11.0,
+        8.0
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0.0,
+            2.0,
+            2.0,
+            5.0
+          ],
+          "texture": "#fish"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            2.0,
+            0.0,
+            5.0
+          ],
+          "texture": "#fish"
+        }
+      }
+    }
+  ]
+}

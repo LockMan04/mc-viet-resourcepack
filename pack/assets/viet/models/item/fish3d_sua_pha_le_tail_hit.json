@@ -1,0 +1,212 @@
+{
+  "textures": {
+    "fish": "viet:item/fish3d_sua_pha_le_hit",
+    "particle": "viet:item/fish3d_sua_pha_le_hit"
+  },
+  "elements": [
+    {
+      "name": "ribbon_0",
+      "from": [
+        5.5,
+        2.0,
+        5.5
+      ],
+      "to": [
+        6.5,
+        8.0,
+        6.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            9.0,
+            3.0,
+            9.5,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "west": {
+          "uv": [
+            9.5,
+            3.0,
+            9.0,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "south": {
+          "uv": [
+            9.5,
+            3.0,
+            10.0,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "north": {
+          "uv": [
+            10.0,
+            3.0,
+            10.5,
+            6.0
+          ],
+          "texture": "#fish"
+        }
+      }
+    },
+    {
+      "name": "ribbon_1",
+      "from": [
+        9.5,
+        2.0,
+        5.5
+      ],
+      "to": [
+        10.5,
+        8.0,
+        6.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            10.5,
+            3.0,
+            11.0,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "west": {
+          "uv": [
+            11.0,
+            3.0,
+            10.5,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            3.0,
+            11.5,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "north": {
+          "uv": [
+            11.5,
+            3.0,
+            12.0,
+            6.0
+          ],
+          "texture": "#fish"
+        }
+      }
+    },
+    {
+      "name": "ribbon_2",
+      "from": [
+        5.5,
+        2.0,
+        9.5
+      ],
+      "to": [
+        6.5,
+        8.0,
+        10.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            12.0,
+            3.0,
+            12.5,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "west": {
+          "uv": [
+            12.5,
+            3.0,
+            12.0,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "south": {
+          "uv": [
+            12.5,
+            3.0,
+            13.0,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "north": {
+          "uv": [
+            13.0,
+            3.0,
+            13.5,
+            6.0
+          ],
+          "texture": "#fish"
+        }
+      }
+    },
+    {
+      "name": "ribbon_3",
+      "from": [
+        9.5,
+        2.0,
+        9.5
+      ],
+      "to": [
+        10.5,
+        8.0,
+        10.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            13.5,
+            3.0,
+            14.0,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "west": {
+          "uv": [
+            14.0,
+            3.0,
+            13.5,
+            6.0
+          ],
+          "texture": "#fish"
+        },
+        "south": {
+          "uv": [
+            0.0,
+            4.0,
+            0.5,
+            7.0
+          ],
+          "texture": "#fish"
+        },
+        "north": {
+          "uv": [
+            0.5,
+            4.0,
+            1.0,
+            7.0
+          ],
+          "texture": "#fish"
+        }
+      }
+    }
+  ]
+}
