@@ -8,6 +8,7 @@ import copy
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import sys
@@ -21,6 +22,21 @@ MANIFEST_PATH = REPO_ROOT / "vendor" / "manifest.json"
 OUTPUT_ZIP = REPO_ROOT / "server-pack.zip"
 FIXED_ZIP_TIME = (2026, 1, 1, 0, 0, 0)
 CHECKED_NAMESPACES = ("incendium", "dnt", "viet", "tooltrims")
+# Text files are LF-normalised before zipping so a build on Windows (CRLF
+# working tree) and a build on Linux/macOS produce the same SHA-1.
+TEXT_SUFFIXES = (".json", ".mcmeta", ".txt", ".md", ".properties", ".lang")
+# vi_vn values that are intentionally identical to en_us (proper names).
+# Any other copied-English value fails the lang gate in verify_merged_pack.
+LANG_SAME_ALLOWLIST = {
+    ("incendium", "incendium"),
+    ("incendium", "incendium.item.ghastling_egg.name"),
+    ("incendium", "incendium.mob.quartz.ghastling.name"),
+    ("dnt", "advancement.dnt.adventure.raid_pale_residence.title"),
+    ("dnt", "⚠⚠⚠"),  # value is just the %s placeholder
+    ("terralith", "biome.terralith.yellowstone"),
+    ("tooltrims", "tooltrims.title"),
+}
+PLACEHOLDER_RE = re.compile(r"%(?:\d+\$)?[sdif]")
 
 
 def sha1_file(path: Path) -> str:
@@ -94,12 +110,18 @@ def is_atlas_path(rel: str) -> bool:
     return rel.startswith("assets/minecraft/atlases/") and rel.endswith(".json")
 
 
+def normalize_text_bytes(rel: str, data: bytes) -> bytes:
+    if rel.lower().endswith(TEXT_SUFFIXES):
+        return data.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+    return data
+
+
 def load_pack_files() -> dict[str, bytes]:
     files: dict[str, bytes] = {}
     for path in sorted(PACK_DIR.rglob("*")):
         if path.is_file():
             rel = path.relative_to(PACK_DIR).as_posix()
-            files[rel] = path.read_bytes()
+            files[rel] = normalize_text_bytes(rel, path.read_bytes())
     return files
 
 
@@ -135,7 +157,12 @@ def extract_vendor_assets(vendor: dict, zip_path: Path, manifest: dict) -> tuple
                     stats["stripped_rules"] += 1
                     continue
 
-                flattened[rel] = zf.read(info)
+                if layer and is_lang_path(rel):
+                    # An overlay lang file would replace the base file whole;
+                    # surface it instead of silently dropping base keys.
+                    stats["overlay_lang_files"] = stats.get("overlay_lang_files", 0) + 1
+                    print(f"WARNING: {vendor['id']} overlay {layer} contains lang file {rel}")
+                flattened[rel] = normalize_text_bytes(rel, zf.read(info))
                 if layer == "" and rel.startswith("assets/minecraft/models/item/") and rel.endswith(".json"):
                     base_mc_item_models.add(rel)
 
@@ -424,7 +451,51 @@ def verify_merged_pack(merged: dict[str, bytes], pack_files: dict[str, bytes], m
             + "\n".join(lines)
         )
 
-    return {"json_files": json_count, "paletted_sprites": len(paletted_sprites)}
+    # 5. Lang gate: every lang file must be a flat string dict (including
+    # local-only files no vendor merged into), and for every namespace that
+    # ships en_us, vi_vn must cover all en_us keys with matching placeholders
+    # and no copied-English values outside the proper-name allowlist.
+    lang_by_ns: dict[str, dict[str, dict[str, str]]] = {}
+    for rel, data in sorted(merged.items()):
+        if is_lang_path(rel):
+            ns, locale = rel.split("/")[1], rel.split("/")[3][:-5]
+            lang_by_ns.setdefault(ns, {})[locale] = parse_lang_dict("merged", rel, data)
+    lang_stats: dict[str, dict[str, int]] = {}
+    lang_errors: list[str] = []
+    for ns, locales in sorted(lang_by_ns.items()):
+        en = locales.get("en_us")
+        vi = locales.get("vi_vn")
+        if en is None or vi is None:
+            continue
+        missing = sorted(k for k in en if k not in vi)
+        copied = sorted(
+            k for k in en
+            if vi.get(k) == en[k] and (ns, k) not in LANG_SAME_ALLOWLIST
+        )
+        empty = sorted(k for k, v in vi.items() if not v.strip())
+        placeholder_bad = sorted(
+            k for k in en
+            if k in vi
+            and sorted(PLACEHOLDER_RE.findall(en[k])) != sorted(PLACEHOLDER_RE.findall(vi[k]))
+        )
+        lang_stats[ns] = {
+            "en": len(en), "vi": len(vi), "missing": len(missing),
+            "copied_en": len(copied), "extra": len([k for k in vi if k not in en]),
+        }
+        for label, keys in (
+            ("missing vi_vn", missing), ("copied English", copied),
+            ("empty vi_vn", empty), ("placeholder mismatch", placeholder_bad),
+        ):
+            if keys:
+                lang_errors.append(f"  {ns}: {label} x{len(keys)}: {keys[:10]}")
+    if lang_errors:
+        raise SystemExit("ERROR: lang gate failed:\n" + "\n".join(lang_errors))
+
+    return {
+        "json_files": json_count,
+        "paletted_sprites": len(paletted_sprites),
+        "lang_stats": lang_stats,
+    }
 
 
 def write_deterministic_zip(merged: dict[str, bytes], out_path: Path) -> None:
@@ -575,9 +646,16 @@ def build(sync_dev: bool) -> None:
 
         combined: dict[str, str] = {}
         sources: list[str] = []
+        vendor_overrides = 0
         for vid, data in v_entries:
-            combined.update(parse_lang_dict(vid, rel, data))
+            vendor_dict = parse_lang_dict(vid, rel, data)
+            vendor_overrides += sum(
+                1 for k, v in vendor_dict.items() if k in combined and combined[k] != v
+            )
+            combined.update(vendor_dict)
             sources.append(vid)
+        if vendor_overrides:
+            print(f"WARNING: {rel}: {vendor_overrides} key(s) overridden vendor-over-vendor")
         if rel in pack_files:
             local_dict = parse_lang_dict("pack", rel, pack_files[rel])
             overridden = sum(1 for k, v in local_dict.items() if k in combined and combined[k] != v)
@@ -603,6 +681,11 @@ def build(sync_dev: bool) -> None:
         print(f"  vendor[{vid}]: {st}")
     for lm in audit["lang_files_merged"]:
         print(f"  lang: {lm['path']} keys={lm['keys']} local_overrides={lm['local_overrides']} sources={lm['sources']}")
+    for ns, st in sorted(vinfo["lang_stats"].items()):
+        print(
+            f"  lang[{ns}]: en={st['en']} vi={st['vi']} missing={st['missing']} "
+            f"copied_en={st['copied_en']} extra={st['extra']}"
+        )
     print(f"  size={size_bytes} bytes")
     print(f"  sha1={zip_sha1}")
 

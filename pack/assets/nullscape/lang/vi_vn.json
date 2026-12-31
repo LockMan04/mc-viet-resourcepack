@@ -1,4 +1,11 @@
 {
   "Desolation": "Vùng Đất Hoang Tàn",
-  "Visit any Nullscape biome": "Đặt chân vào bất kỳ quần xã sinh vật nào của Nullscape"
+  "Visit any Nullscape biome": "Đặt chân vào bất kỳ quần xã sinh vật nào của Nullscape",
+  "biome.nullscape.infestation": "Vùng Xâm Nhiễm",
+  "structure.nullscape.crashed_ship": "Phi Thuyền Rơi",
+  "structure.nullscape.rift": "Khe Nứt Hư Không",
+  "biome.nullscape.void_barrens": "Hoang Địa Hư Không",
+  "structure.nullscape.dragon_skeleton": "Bộ Xương Rồng",
+  "biome.nullscape.crystal_peaks": "Đỉnh Pha Lê",
+  "biome.nullscape.shadowlands": "Vùng Bóng Tối"
 }
