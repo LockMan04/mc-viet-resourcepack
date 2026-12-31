@@ -1,0 +1,84 @@
+{
+  "target_format": [97, 1],
+  "cache_dir_name": "mc-viet-rp-cache",
+  "pack_mcmeta_expected": {
+    "min_format": [97, 0],
+    "max_format": [97, 1]
+  },
+  "strip_segments": ["optifine", "shaders"],
+  "strip_filenames": ["gpu_warnlist.json"],
+  "strip_prefixes": ["data/"],
+  "merge_rules": {
+    "sparkles_range_dispatch_items": {
+      "vendor": "sparkles",
+      "min_vendor_threshold": 1450000,
+      "items": [
+        "bow",
+        "crossbow",
+        "diamond_axe",
+        "diamond_pickaxe",
+        "diamond_sword",
+        "golden_sword",
+        "nether_star",
+        "netherite_axe",
+        "netherite_pickaxe",
+        "netherite_sword",
+        "stone_sword",
+        "trident"
+      ]
+    },
+    "dnt_select_items": {
+      "vendor": "dnt-main",
+      "items": {
+        "structure_block": {
+          "property": "minecraft:component",
+          "component": "minecraft:custom_model_data",
+          "expected_when": {
+            "strings": ["dnt:16x_logo"]
+          }
+        }
+      }
+    }
+  },
+  "vendors": [
+    {
+      "id": "sparkles",
+      "filename": "Sparkles_v1.1.12.zip",
+      "url": "https://cdn.modrinth.com/data/HfNmMQ9E/versions/NdrflooY/Sparkles_v1.1.12.zip",
+      "sha1": "a897748140141b2a2b54f7f57193244aabbff620",
+      "layers": [
+        "",
+        "1-20-5-overlay/",
+        "1-21-4-overlay/",
+        "1-21-9-overlay/",
+        "26-1-overlay/"
+      ],
+      "skip_overlays": ["wolf-overlay/"],
+      "strip_legacy_mc_item_models": true
+    },
+    {
+      "id": "dnt-main",
+      "filename": "Dungeons and Taverns v6.2.0.zip",
+      "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/oEMI4EMf/Dungeons%20and%20Taverns%20v6.2.0.zip",
+      "sha1": "43af1cfc269831bf1074b489b109d8096e94c210",
+      "layers": [""],
+      "extract_prefixes": ["assets/"]
+    },
+    {
+      "id": "dnt-ancient-city",
+      "filename": "DnT Ancient City Overhaul v4.zip",
+      "url": "https://cdn.modrinth.com/data/DNuNq5bb/versions/Fns9y171/DnT%20Ancient%20City%20Overhaul%20v4.zip",
+      "sha1": "c7a00a084cdd2411415289d8939c208cbd9db6cf",
+      "layers": [""],
+      "extract_prefixes": ["assets/"]
+    },
+    {
+      "id": "dnt-woodland-mansion",
+      "filename": "DnT Woodland Mansion Overhaul 2.2.1.zip",
+      "url": "https://cdn.modrinth.com/data/3GfxWFCy/versions/RlEVYM4i/DnT%20Woodland%20Mansion%20Overhaul%202.2.1.zip",
+      "sha1": "355a09d07e0ddb418c592f92426a79db4c729f31",
+      "layers": [""],
+      "extract_prefixes": ["assets/"]
+    }
+  ]
+}
