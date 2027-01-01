@@ -465,7 +465,10 @@ def verify_merged_pack(merged: dict[str, bytes], pack_files: dict[str, bytes], m
     for ns, locales in sorted(lang_by_ns.items()):
         en = locales.get("en_us")
         vi = locales.get("vi_vn")
-        if en is None or vi is None:
+        if en is None:
+            continue
+        if vi is None:
+            lang_errors.append(f"  {ns}: missing vi_vn.json completely ({len(en)} en_us keys)")
             continue
         missing = sorted(k for k in en if k not in vi)
         copied = sorted(
