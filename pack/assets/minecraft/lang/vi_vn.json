@@ -1,3 +1,18 @@
 {
-  "block.minecraft.trapped_chest": "Rương Riêng Tư"
+  "block.minecraft.trapped_chest": "Rương Riêng Tư",
+  "enchantment.minecraft.fortune": "Gia tài",
+  "item.minecraft.lingering_potion.effect.dnt_blindness": "Thuốc Đọng Mù Lòa",
+  "item.minecraft.lingering_potion.effect.dnt_mining_fatigue": "Thuốc Đọng Lời Nguyền Trưởng Lão",
+  "item.minecraft.lingering_potion.effect.dnt_levitation": "Thuốc Đọng Bay Bổng",
+  "item.minecraft.lingering_potion.effect.dnt_nausea": "Thuốc Đọng Choáng Váng",
+  "item.minecraft.lingering_potion.effect.dnt_wither": "Thuốc Đọng Phân Rã",
+  "item.minecraft.potion.effect.dnt_levitation": "Thuốc Bay Bổng",
+  "item.minecraft.potion.effect.dnt_wither": "Thuốc Phân Rã",
+  "item.minecraft.splash_potion.effect.dnt_dolphins_grace": "Thuốc Ném Ơn Cá Heo",
+  "item.minecraft.splash_potion.effect.dnt_levitation": "Thuốc Ném Bay Bổng",
+  "item.minecraft.splash_potion.effect.dnt_water_breathing": "Thuốc Ném Thở Dưới Nước",
+  "item.minecraft.splash_potion.effect.dnt_wither": "Thuốc Ném Phân Rã",
+  "item.minecraft.tipped_arrow.effect.dnt_levitation": "Mũi Tên Bay Bổng",
+  "item.minecraft.tipped_arrow.effect.dnt_nausea": "Mũi Tên Choáng Váng",
+  "item.minecraft.tipped_arrow.effect.dnt_wither": "Mũi Tên Phân Rã"
 }

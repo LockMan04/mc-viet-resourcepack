@@ -10,7 +10,7 @@ The six cooking item sprites in `pack/assets/viet/textures/item/` use 32 × 32 t
 - **Sparkles `v1.1.12`** (Incendium visuals + biome/item `vi_vn` localizations; overlays flattened up to `[97, 1]`, OptiFine/shaders/`gpu_warnlist.json`/legacy `overrides` stripped)
 - **Dungeons and Taverns `v6.2.0`**, **Ancient City Overhaul `v4`**, and **Woodland Mansion Overhaul `2.2.1`** (`assets/` only; the other 8 MC 26.3 DnT addon zips contain zero `assets/` files)
 
-Lang JSONs merge in manifest order with `pack/` winning locally. Item definition collisions (12 Sparkles `range_dispatch` items + DnT `structure_block.json`) are wrapped around `pack/` as `fallback`, and unconfigured path collisions fail closed.
+Lang JSONs merge in manifest order with `pack/` winning locally. Local `vi_vn` overrides live in `pack/assets/<namespace>/lang/vi_vn.json` (dnt, incendium, minecraft, nullscape, structory, structory_towers, terralith, towns_and_towers); Towns and Towers ships zero `assets/` in its official datapack zip, so its structure names exist only as a local override. The builder fails if any namespace with `en_us` is missing `vi_vn` keys, has placeholder mismatches, or copies English values outside a small proper-name allowlist, and it LF-normalises text files before zipping (see `.gitattributes`) so the zip SHA-1 is stable across operating systems. Item definition collisions (12 Sparkles `range_dispatch` items + DnT `structure_block.json`) are wrapped around `pack/` as `fallback`, and unconfigured path collisions fail closed.
 
 ```powershell
 python build_pack.py --sync-dev

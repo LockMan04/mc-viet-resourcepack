@@ -1,0 +1,8 @@
+# Keep text files LF on every OS so build_pack.py produces the same
+# server-pack.zip SHA-1 from a Windows or Linux/macOS checkout.
+* text=auto eol=lf
+*.png binary
+*.zip binary
+*.jar binary
+*.jpg binary
+*.ogg binary
